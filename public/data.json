@@ -1,0 +1,231 @@
+{
+    "user": {
+        "id": 1,
+        "name": "Frontis Admin",
+        "email": "admin@frontis.com",
+        "role": "superadmin",
+        "github_username": "frontis-dev",
+        "password": "password",
+        "wp_api_token": "wp_live_8429...unique_token"
+    },
+    "users": [
+        {
+            "id": 1,
+            "name": "Frontis Admin",
+            "email": "admin@frontis.com",
+            "role": "super-admin",
+            "github_username": "frontis-dev",
+            "password": "password",
+            "wp_api_token": "wp_live_8429...unique_token"
+        },
+        {
+            "id": 2,
+            "name": "Project Manager",
+            "email": "pm@frontis.com",
+            "role": "admin",
+            "github_username": "pm-dev",
+            "password": "password",
+            "wp_api_token": "wp_live_9231...unique_token"
+        },
+        {
+            "id": 3,
+            "name": "Demo User",
+            "email": "demo@frontis.com",
+            "password": "demo_password_2026",
+            "role": "user",
+            "github_username": "demo-account",
+            "wp_api_token": "wp_live_demo...unique_token"
+        }
+    ],
+    "clouds": [
+        {
+            "id": 101,
+            "name": "Production Server-01",
+            "provider": "Hostinger",
+            "ip_address": "192.168.1.45",
+            "region": "Singapore",
+            "plan": "Cloud Startup",
+            "os_version": "Ubuntu 22.04 LTS",
+            "web_server": "Nginx",
+            "specs": {
+                "cpu": "2 Cores",
+                "ram": "4 GB",
+                "disk": "50 GB SSD"
+            },
+            "status": "online",
+            "tags": [
+                "production",
+                "main"
+            ]
+        },
+        {
+            "id": 102,
+            "name": "Staging Server-01",
+            "provider": "DigitalOcean",
+            "ip_address": "159.203.1.88",
+            "region": "New York",
+            "plan": "Premium Intel",
+            "os_version": "Ubuntu 20.04 LTS",
+            "web_server": "OpenLiteSpeed",
+            "specs": {
+                "cpu": "4 Cores",
+                "ram": "8 GB",
+                "disk": "160 GB NVMe"
+            },
+            "status": "online",
+            "tags": [
+                "staging",
+                "testing"
+            ]
+        },
+        {
+            "id": 103,
+            "name": "Backup Server",
+            "provider": "AWS",
+            "ip_address": "54.12.33.21",
+            "region": "Frankfurt",
+            "plan": "t3.medium",
+            "os_version": "Debian 11",
+            "web_server": "Apache",
+            "specs": {
+                "cpu": "2 Cores",
+                "ram": "4 GB",
+                "disk": "500 GB HDD"
+            },
+            "status": "maintenance",
+            "tags": [
+                "backup",
+                "storage"
+            ]
+        }
+    ],
+    "sites": [
+        {
+            "id": 1,
+            "cloud_id": 101,
+            "title": "Frontis Official Blog",
+            "domain": "blog.frontis.com",
+            "url": "https://blog.frontis.com",
+            "status": "production",
+            "is_active": true,
+            "wp_version": "6.4.2",
+            "php_version": "8.2",
+            "github_repository": "boom-devs/frontis-portal",
+            "github_branch": "main",
+            "coolify_app_uuid": "cl9x...abc",
+            "image_url": "https://frontis.com/og-image.jpg",
+            "settings": {
+                "metrics": {
+                    "cpu_usage": "12%",
+                    "memory_usage": "256MB",
+                    "disk_usage": "1.2GB"
+                },
+                "auto_backup": true,
+                "ssl_enabled": true
+            },
+            "created_at": "2026-05-05T10:40:00Z"
+        },
+        {
+            "id": 2,
+            "cloud_id": 102,
+            "title": "E-commerce Store",
+            "domain": "shop.frontis.com",
+            "url": "https://shop.frontis.com",
+            "status": "staging",
+            "is_active": true,
+            "wp_version": "6.4.1",
+            "php_version": "8.1",
+            "github_repository": "boom-devs/frontis-shop",
+            "github_branch": "develop",
+            "coolify_app_uuid": "cl9y...def",
+            "image_url": "https://frontis.com/shop-og.jpg",
+            "settings": {
+                "metrics": {
+                    "cpu_usage": "45%",
+                    "memory_usage": "1.2GB",
+                    "disk_usage": "5.5GB"
+                },
+                "auto_backup": true,
+                "ssl_enabled": true
+            },
+            "created_at": "2026-05-05T10:45:00Z"
+        },
+        {
+            "id": 3,
+            "cloud_id": 101,
+            "title": "Corporate Portfolio",
+            "domain": "corp.frontis.com",
+            "url": "https://corp.frontis.com",
+            "status": "production",
+            "is_active": false,
+            "wp_version": "6.3.2",
+            "php_version": "7.4",
+            "github_repository": "boom-devs/frontis-corp",
+            "github_branch": "main",
+            "coolify_app_uuid": "cl9z...ghi",
+            "image_url": "https://frontis.com/corp-og.jpg",
+            "settings": {
+                "metrics": {
+                    "cpu_usage": "2%",
+                    "memory_usage": "128MB",
+                    "disk_usage": "0.5GB"
+                },
+                "auto_backup": false,
+                "ssl_enabled": true
+            },
+            "created_at": "2026-05-05T10:50:00Z"
+        }
+    ],
+    "site_pages": [
+        {
+            "id": 501,
+            "site_id": 1,
+            "site_slug": "frontis-blog",
+            "pages": [
+                {
+                    "title": "Home",
+                    "url": "/",
+                    "type": "page",
+                    "last_sync": "2026-05-05T09:00:00Z"
+                },
+                {
+                    "title": "About Us",
+                    "url": "/about",
+                    "type": "page",
+                    "last_sync": "2026-05-05T09:05:00Z"
+                },
+                {
+                    "title": "Contact",
+                    "url": "/contact",
+                    "type": "page",
+                    "last_sync": "2026-05-05T09:10:00Z"
+                }
+            ]
+        },
+        {
+            "id": 502,
+            "site_id": 2,
+            "site_slug": "frontis-shop",
+            "pages": [
+                {
+                    "title": "Storefront",
+                    "url": "/",
+                    "type": "page",
+                    "last_sync": "2026-05-05T09:20:00Z"
+                },
+                {
+                    "title": "Product List",
+                    "url": "/products",
+                    "type": "page",
+                    "last_sync": "2026-05-05T09:25:00Z"
+                },
+                {
+                    "title": "Cart",
+                    "url": "/cart",
+                    "type": "page",
+                    "last_sync": "2026-05-05T09:30:00Z"
+                }
+            ]
+        }
+    ]
+}
